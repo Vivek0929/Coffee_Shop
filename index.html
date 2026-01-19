@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Day</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h1 class="logo">Coffee Day</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="themeToggle">☕</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h2>Fresh Coffee. Cozy Vibes.</h2>
+        <p>Your daily dose of handcrafted perfection.</p>
+        <button class="cta">Explore Menu</button>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="card">
+                <h3>Espresso</h3>
+                <p>Strong and bold</p>
+                <span>₹120</span>
+                <button class="add-to-cart" data-name="Espresso" data-price="120">
+    Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <h3>Cappuccino</h3>
+                <p>Rich & creamy</p>
+                <span>₹150</span>
+                <button class="add-to-cart" data-name="Cappuccino" data-price="150">
+    Add to Cart
+</button>
+
+            </div>
+            <div class="card">
+                <h3>Cold Brew</h3>
+                <p>Smooth & refreshing</p>
+                <span>₹180</span>
+                <button class="add-to-cart" data-name="Cold Brew" data-price="180">
+    Add to Cart
+</button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>
+            Brew Haven is a neighborhood coffee shop focused on quality beans,
+            skilled brewing, and warm experiences.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Brew Haven Coffee. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
